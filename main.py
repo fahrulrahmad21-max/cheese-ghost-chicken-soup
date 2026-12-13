@@ -11,6 +11,7 @@ PAYOFF = "silky, salty, steam fogging the kitchen windows"
 
 
 def build_line() -> str:
+    """Assemble dish, trick, and payoff into the single entry line."""
     return f"{DISH}: {TRICK} — {PAYOFF}."
 
 
